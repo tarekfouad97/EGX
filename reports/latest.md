@@ -1,60 +1,60 @@
-# EGX Swing Scan - session 2026-11-26
+# EGX Swing Scan - session 2026-11-29
 
-_Generated 2026-11-27 00:05 Cairo. Run status: **DEGRADED**._
+_Generated 2026-11-29 23:08 Cairo. Run status: **DEGRADED**._
 
 > ⚠ Some data came from the fallback source or was dropped. See Data quality below.
 
-**Regime: RISK-OFF** | EGX30 50,312 (+3.7% 1M) - EGX30 below 50 EMA with 20 < 50 - risk halved, breakouts suppressed
+**Regime: RISK-OFF** | EGX30 50,747 (+2.9% 1M) - EGX30 below 50 EMA with 20 < 50 - risk halved, breakouts suppressed
 
-Scanned 239 stocks, 101 filtered out (currency/liquidity/volatility), **4 setups**. Sizing: 20,000 EGP capital, 1.0% risk/trade x 0.5 regime multiplier.
+Scanned 239 stocks, 96 filtered out (currency/liquidity/volatility), **4 setups**. Sizing: 20,000 EGP capital, 1.0% risk/trade x 0.5 regime multiplier.
 
 AI news & fundamentals review: skipped - ANTHROPIC_API_KEY not set.
 
 | # | Ticker | Setup | Q | Close | Entry (buy-stop) | Stop | T1 | T2 | R:R T1 | Risk % | Shares | Position EGP |
 |---|--------|-------|---|-------|------------------|------|----|----|--------|--------|--------|--------------|
-| 1 | **SDTI** | PULLBACK | 75 | 84.08 | 85.33 | 79.88 | 93.50 | 101.68 | 1.5R | 6.4% | 18 | 1,536 |
-| 2 | **AMOC** | BOUNCE | 65 | 12.00 | 12.22 | 11.13 | 13.31 | 15.49 | 1.0R | 8.9% | 91 | 1,112 |
-| 3 | **AMIA** | BOUNCE | 60 | 15.45 | 15.76 | 14.43 | 17.09 | 19.75 | 1.0R | 8.4% | 75 | 1,182 |
-| 4 | **ADRI** | PULLBACK | 45 | 12.83 | 13.14 | 12.06 | 14.76 | 16.38 | 1.5R | 8.2% | 92 | 1,209 |
+| 1 | **ETRS** | PULLBACK | 85 | 11.10 | 11.39 | 10.58 | 12.60 | 13.82 | 1.5R | 7.1% | 123 | 1,401 |
+| 2 | **SDTI** | PULLBACK | 75 | 86.00 | 88.11 | 79.97 | 100.32 | 112.53 | 1.5R | 9.2% | 12 | 1,057 |
+| 3 | **EGS370O1C013** | PULLBACK | 65 | 44.91 | 46.82 | 42.04 | 53.99 | 61.16 | 1.5R | 10.2% | 20 | 936 |
+| 4 | **AMOC** | BOUNCE | 50 | 11.95 | 12.25 | 11.50 | 13.00 | 14.50 | 1.0R | 6.1% | 133 | 1,629 |
 
-### 1. SDTI - Sharm Dreams Co. for Tourism Investment (PULLBACK)
-Consumer Services | ATR 3.219 (3.8%/day) | ADV 15.7M EGP | RSI 50.5 | EMA10 84.057 | RS vs EGX30 -0.9pts
+### 1. ETRS - Egyptian Transport And Commercial Services Co. (Egytrans Nosco) (PULLBACK)
+Transportation | ATR 0.395 (3.6%/day) | ADV 18.5M EGP | RSI 55.5 | EMA10 11.037 | RS vs EGX30 +3.8pts
 
-- Uptrend: EMA20 84.18 > EMA50 81.49 > SMA200 57.07
-- Pulled back toward EMA20 84.18 (low 82.40)
-- RSI 50 reset, Stoch %K 37 above %D 34 and rising
+- Uptrend: EMA20 10.94 > EMA50 10.78 > SMA200 9.48
+- Pulled back toward EMA20 10.94 (low 11.03)
+- RSI 56 reset, Stoch %K 50 above %D 49 and rising
+- ⚠ 1M high 11.58 sits below T1 - resistance
+
+**Fundamentals:** P/E 13.73 | P/B 2.24 | EPS 0.81 | ROE 17.3% | Div yield 3.2% | D/E 0.20 | Net income 0.13B | Mkt cap 2.50B
+
+### 2. SDTI - Sharm Dreams Co. for Tourism Investment (PULLBACK)
+Consumer Services | ATR 3.383 (3.9%/day) | ADV 15.9M EGP | RSI 55.3 | EMA10 84.411 | RS vs EGX30 +4.0pts
+
+- Uptrend: EMA20 84.35 > EMA50 81.67 > SMA200 57.36
+- Pulled back toward EMA20 84.35 (low 82.25)
+- RSI 55 reset, Stoch %K 40 above %D 38 and rising
 - ⚠ 1M high 90.99 sits below T1 - resistance
 
-**Fundamentals:** P/E n/a | P/B n/a | EPS n/a | ROE n/a | Div yield 0.0% | D/E 3.29 | Net income n/a | Mkt cap 4.46B
+**Fundamentals:** P/E n/a | P/B n/a | EPS n/a | ROE n/a | Div yield 0.0% | D/E 3.29 | Net income n/a | Mkt cap 4.56B
 
-### 2. AMOC - Alexandria Mineral Oils Co. (BOUNCE)
-Energy Minerals | ATR 0.544 (4.5%/day) | ADV 123.6M EGP | RSI 35.0 | EMA10 12.585 | RS vs EGX30 -9.6pts
+### 3. EGS370O1C013 - National Printing (PULLBACK)
+Commercial Services | ATR 3.122 (7.0%/day) | ADV 6.1M EGP | RSI 45.9 | EMA10 45.176 | RS vs EGX30 -5.3pts
 
-- Above SMA200 9.97 - long-term trend intact
-- RSI 35 (prev 33) oversold and turning up
-- Low 11.54 pierced lower Bollinger band 11.93
-- ⚠ Earnings due 2026-12-02 - inside the holding window
-
-**Fundamentals:** P/E 6.27 | P/B 2.89 | EPS 1.92 | ROE 47.1% | Div yield 10.1% | D/E 0.00 | Net income 1.33B | Mkt cap 15.50B | Next earnings 2026-12-02
-
-### 3. AMIA - Arab Moltaqa Investments Company (BOUNCE)
-Finance | ATR 0.823 (5.3%/day) | ADV 7.4M EGP | RSI 33.5 | EMA10 16.217 | RS vs EGX30 -11.1pts
-
-- Above SMA200 11.43 - long-term trend intact
-- RSI 33 (prev 33) oversold and turning up
-- Low 15.05 pierced lower Bollinger band 15.26
-
-**Fundamentals:** P/E 18.85 | P/B 6.03 | EPS 0.82 | ROE 28.7% | Div yield 0.7% | D/E 4.10 | Net income 0.27B | Mkt cap 7.89B
-
-### 4. ADRI - Arab Development & Real Estate Investment (PULLBACK)
-Finance | ATR 0.675 (5.3%/day) | ADV 29.6M EGP | RSI 50.4 | EMA10 12.826 | RS vs EGX30 -4.4pts
-
-- Uptrend: EMA20 12.84 > EMA50 12.41 > SMA200 8.66
-- Pulled back toward EMA20 12.84 (low 12.81)
-- RSI 50 reset, Stoch %K 57 above %D 53 and rising
-- ⚠ 1M high 13.72 sits below T1 - resistance
+- Uptrend: EMA20 45.85 > EMA50 44.52 > SMA200 30.61
+- Pulled back toward EMA20 45.85 (low 43.61)
+- RSI 46 reset, Stoch %K 48 above %D 47 and rising
+- ⚠ 1M high 52 sits below T1 - resistance
 
 **Fundamentals:** P/E n/a | P/B n/a | EPS n/a | ROE n/a | Div yield n/a | D/E n/a | Net income n/a | Mkt cap n/a
+
+### 4. AMOC - Alexandria Mineral Oils Co. (BOUNCE)
+Energy Minerals | ATR 0.526 (4.4%/day) | ADV 102.9M EGP | RSI 34.4 | EMA10 12.470 | RS vs EGX30 -13.4pts
+
+- Above SMA200 9.99 - long-term trend intact
+- RSI 34 (prev 35) oversold, still falling; Stoch %K 16 > %D 12
+- Low 11.90 within 1% of lower Bollinger band 11.85
+
+**Fundamentals:** P/E 4.48 | P/B 2.88 | EPS 2.67 | ROE 55.3% | Div yield 10.0% | D/E 0.00 | Net income 1.33B | Mkt cap 15.43B | Next earnings 2027-03-03
 
 ## Data quality
 
@@ -62,63 +62,63 @@ Universe 296 | screener OK 239 | recovered from fallback 0 | dropped 57
 
 **Dropped** (no fresh, complete data from any source):
 
-- ACFR: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- ALEX: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
+- ACFR: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- ALEX: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
 - ALXD: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- ANCC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- APPC: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- APPF: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- CID: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- ANCC: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- APPC: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- APPF: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- CID: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
 - CPME: screener missing sma200; fallback fetch failed (HTTP Error 404: Not Found)
-- DCCC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback also stale (last bar 2026-11-25)
-- DCRC: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- EEP: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EFAC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EGOTH: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EGS30AJ1C016-EGP: stale bar 2026-11-25 (session 2026-11-26); fallback history too short
+- DCCC: screener missing atr, ema20, ema50, sma200 ...; fallback also stale (last bar 2026-11-26)
+- DCRC: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- EEP: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EFAC: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGOTH: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGS30AJ1C016-EGP: stale bar 2026-11-25 (session 2026-11-29); fallback history too short
 - EGS3E071C013-EGP: screener missing sma200; fallback history too short
-- EGS48271C018-EGP: stale bar 2026-11-25 (session 2026-11-26); fallback history too short
-- EGS65101C015: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EGS65621C012: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EGS65861C014: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EGS659O1C015: stale bar 2026-11-25 (session 2026-11-26); fallback history too short
-- EGS72L31C011: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EGWA: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EITP: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- ELAB: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- ENPI: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- GEOS: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGS48271C018-EGP: stale bar 2026-11-25 (session 2026-11-29); fallback history too short
+- EGS65101C015: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGS65621C012: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGS65861C014: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGS659O1C015: stale bar 2026-11-25 (session 2026-11-29); fallback history too short
+- EGS72L31C011: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGWA: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EITP: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- ELAB: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- ENPI: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- GEOS: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
 - GOUR: screener missing sma200; fallback fetch failed (HTTP Error 404: Not Found)
-- GROV: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- GTHE: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- HDST: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- IRAX: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- KNGC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- GROV: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- GTHE: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- HDST: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- IRAX: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- KNGC: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
 - KORA: screener missing sma200; fallback fetch failed (HTTP Error 404: Not Found)
-- LKGP: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- MITR: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- MLIC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- MMHC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- NAMI: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- LKGP: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- MITR: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- MLIC: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- MMHC: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- NAMI: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
 - NBCC: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- NBKE: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- NCGC: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- NFCI: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- NMIN: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- OCAP: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- PACH: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- PMSC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- POCO: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- NBKE: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- NCGC: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- NFCI: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- NMIN: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- OCAP: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- PACH: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- PMSC: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- POCO: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
 - RMTV: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- SIEG: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- SINA: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- SMPP: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- SNFI: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
+- SIEG: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- SINA: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- SMPP: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- SNFI: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
 - SPRK: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- SUCE: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- TORA: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- WATP: stale bar 2026-11-25 (session 2026-11-26); fallback fetch failed (HTTP Error 404: Not Found)
-- YAYT: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- SUCE: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- TORA: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- WATP: stale bar 2026-11-25 (session 2026-11-29); fallback fetch failed (HTTP Error 404: Not Found)
+- YAYT: screener missing atr, ema20, ema50, sma200 ...; fallback fetch failed (HTTP Error 404: Not Found)
 
 <details><summary>Run log</summary>
 
@@ -126,10 +126,10 @@ Universe 296 | screener OK 239 | recovered from fallback 0 | dropped 57
 |---|---|---|
 | UNIVERSE | OK | 296 stocks from TradingView |
 | INDEX | OK | EGX30 from TradingView |
-| SESSION | OK | 2026-11-26 (newest trade in screener data) |
+| SESSION | OK | 2026-11-29 (newest trade in screener data) |
 | VALIDATE | PARTIAL | 239 ready, 57 need recovery |
 | RECOVER | PARTIAL | 0 recovered, 57 dropped |
-| ENRICH | PARTIAL | previous-bar Stoch for 0/3 pullback candidates |
+| ENRICH | PARTIAL | previous-bar Stoch for 0/5 pullback candidates |
 | SCAN | OK | 4 setups from 239 stocks |
 | AI_REVIEW | SKIPPED | ANTHROPIC_API_KEY not set |
 

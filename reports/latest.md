@@ -1,161 +1,132 @@
-# EGX Swing Scan - session 2026-12-07
+# EGX Swing Scan - session 2026-12-08
 
-_Generated 2026-12-08 04:45 Cairo. Run status: **DEGRADED**._
+_Generated 2026-12-09 01:53 Cairo. Run status: **DEGRADED**._
 
 > ⚠ Some data came from the fallback source or was dropped. See Data quality below.
 
-**Regime: RISK-OFF** | EGX30 51,325 (+0.9% 1M) - EGX30 below 50 EMA with 20 < 50 - risk halved, breakouts suppressed
+**Regime: RISK-OFF** | EGX30 51,230 (+0.5% 1M) - EGX30 below 50 EMA with 20 < 50 - risk halved, breakouts suppressed
 
-Scanned 257 stocks, 104 filtered out (currency/liquidity/volatility), **9 setups**. Sizing: 20,000 EGP capital, 1.0% risk/trade x 0.5 regime multiplier.
+Scanned 240 stocks, 88 filtered out (currency/liquidity/volatility), **5 setups**. Sizing: 20,000 EGP capital, 1.0% risk/trade x 0.5 regime multiplier.
 
 AI news & fundamentals review: skipped - ANTHROPIC_API_KEY not set.
 
 | # | Ticker | Setup | Q | Close | Entry (buy-stop) | Stop | T1 | T2 | R:R T1 | Risk % | Shares | Position EGP |
 |---|--------|-------|---|-------|------------------|------|----|----|--------|--------|--------|--------------|
-| 1 | **ACGC** | PULLBACK | 85 | 13.63 | 13.69 | 13.17 | 14.47 | 15.25 | 1.5R | 3.8% | 192 | 2,628 |
-| 2 | **ETEL** | PULLBACK | 70 | 132.70 | 133.43 | 126.69 | 143.54 | 153.65 | 1.5R | 5.1% | 14 | 1,868 |
-| 3 | **ARCC** | PULLBACK | 70 | 67.32 | 69.02 | 65.87 | 73.74 | 78.47 | 1.5R | 4.6% | 31 | 2,140 |
-| 4 | **BIOC** | PULLBACK | 65 | 370.40 | 411.51 | 330.89 | 532.44 | 653.37 | 1.5R | 19.6% | 1 | 412 |
-| 5 | **SCEM** | PULLBACK | 65 | 97.61 | 100.26 | 91.44 | 113.49 | 126.72 | 1.5R | 8.8% | 11 | 1,103 |
-| 6 | **SAUD** | PULLBACK | 65 | 22.57 | 22.94 | 21.59 | 24.97 | 26.99 | 1.5R | 5.9% | 74 | 1,698 |
-| 7 | **LCSW** | PULLBACK | 65 | 39.98 | 40.68 | 36.77 | 46.54 | 52.41 | 1.5R | 9.6% | 25 | 1,017 |
-| 8 | **ETRS** | PULLBACK | 55 | 11.01 | 11.13 | 10.64 | 11.87 | 12.60 | 1.5R | 4.4% | 204 | 2,271 |
-| 9 | **AIH** | PULLBACK | 50 | 0.811 | 0.833 | 0.764 | 0.936 | 1.040 | 1.5R | 8.3% | 1,449 | 1,207 |
+| 1 | **ETEL** | PULLBACK | 80 | 134.75 | 135.21 | 129.70 | 143.48 | 151.74 | 1.5R | 4.1% | 18 | 2,434 |
+| 2 | **INFI** | PULLBACK | 80 | 135.50 | 139.79 | 128.82 | 156.24 | 172.70 | 1.5R | 7.8% | 9 | 1,258 |
+| 3 | **BQDC** | PULLBACK | 70 | 5.20 | 5.23 | 4.86 | 5.78 | 6.34 | 1.5R | 7.1% | 270 | 1,412 |
+| 4 | **SCEM** | PULLBACK | 65 | 95.89 | 98.37 | 91.57 | 108.57 | 118.77 | 1.5R | 6.9% | 14 | 1,377 |
+| 5 | **ETRS** | PULLBACK | 55 | 11.15 | 11.20 | 10.66 | 12.01 | 12.82 | 1.5R | 4.8% | 185 | 2,072 |
 
-### 1. ACGC - Arab Cotton Ginning Co. (PULLBACK)
-Process Industries | ATR 0.454 (3.3%/day) | ADV 11.0M EGP | RSI 51.2 | EMA10 13.624 | RS vs EGX30 +4.3pts
+### 1. ETEL - Telecom Egypt (PULLBACK)
+Communications | ATR 4.583 (3.4%/day) | ADV 666.3M EGP | RSI 50.9 | EMA10 133.696 | RS vs EGX30 +4.4pts
 
-- Uptrend: EMA20 13.60 > EMA50 13.43 > SMA200 10.51
-- Pulled back toward EMA20 13.60 (low 13.40)
-- RSI 51 reset, Stoch %K 59 above %D 58 and rising
-- ⚠ 1M high 14.2 sits below T1 - resistance
+- Uptrend: EMA20 134.25 > EMA50 132.57 > SMA200 109.47
+- Pulled back toward EMA20 134.25 (low 132.00)
+- RSI 51 reset, Stoch %K 23 above %D 15 and rising
 
-**Fundamentals:** P/E n/a | P/B 1.67 | EPS n/a | ROE n/a | Div yield 0.0% | D/E n/a | Net income 0.40B | Mkt cap 3.90B
+**Fundamentals:** P/E 7.68 | P/B 3.61 | EPS 17.56 | ROE 42.3% | Div yield 1.1% | D/E 0.70 | Net income 20.37B | Mkt cap 230.03B | Next earnings 2027-03-04
 
-### 2. ETEL - Telecom Egypt (PULLBACK)
-Communications | ATR 4.724 (3.6%/day) | ADV 662.9M EGP | RSI 47.6 | EMA10 133.461 | RS vs EGX30 +2.7pts
+### 2. INFI - Ismailia National Food Industries (PULLBACK)
+Consumer Non-Durables | ATR 9.858 (7.3%/day) | ADV 35.3M EGP | RSI 48.4 | EMA10 137.641 | RS vs EGX30 +12.9pts
 
-- Uptrend: EMA20 134.20 > EMA50 132.48 > SMA200 109.26
-- Pulled back toward EMA20 134.20 (low 129.06)
-- RSI 48 reset, Stoch %K 12 above %D 11 and rising
+- Uptrend: EMA20 138.14 > EMA50 134.22 > SMA200 113.42
+- Pulled back toward EMA20 138.14 (low 133.75)
+- RSI 48 reset, Stoch %K 22 above %D 19 and rising
 
-**Fundamentals:** P/E 7.56 | P/B 3.56 | EPS 17.56 | ROE 42.3% | Div yield 1.1% | D/E 0.70 | Net income 20.37B | Mkt cap 226.53B | Next earnings 2027-03-04
+**Fundamentals:** P/E n/a | P/B 11.45 | EPS n/a | ROE n/a | Div yield 0.0% | D/E 0.05 | Net income 0.07B | Mkt cap 2.76B
 
-### 3. ARCC - Arabian Cement Company (PULLBACK)
-Non-Energy Minerals | ATR 2.177 (3.2%/day) | ADV 18.3M EGP | RSI 50.0 | EMA10 67.333 | RS vs EGX30 +0.3pts
+### 3. BQDC - Banque du Caire (PULLBACK)
+Finance | ATR 0.115 (2.2%/day) | ADV 75.9M EGP | RSI 51.1 | EMA10 5.277 | RS vs EGX30 -7.3pts
 
-- Uptrend: EMA20 67.31 > EMA50 67.31 > SMA200 60.49
-- Pulled back toward EMA20 67.31 (low 66.96)
-- RSI 50 reset, Stoch %K 44 above %D 39 and rising
+- Uptrend: EMA20 5.26 > EMA50 4.92 > SMA200 4.19
+- Pulled back toward EMA20 5.26 (low 5.12)
+- RSI 51 reset, Stoch %K 8 above %D 7 and rising
 
-**Fundamentals:** P/E n/a | P/B 5.44 | EPS n/a | ROE n/a | Div yield 8.0% | D/E n/a | Net income 3.58B | Mkt cap 25.24B | Next earnings 2027-03-03
+**Fundamentals:** P/E n/a | P/B n/a | EPS n/a | ROE n/a | Div yield n/a | D/E n/a | Net income n/a | Mkt cap 79.30B
 
-### 4. BIOC - GlaxoSmithKline S.A.E. (PULLBACK)
-Distribution Services | ATR 27.004 (7.3%/day) | ADV 90.0M EGP | RSI 52.2 | EMA10 374.041 | RS vs EGX30 +18.5pts
+### 4. SCEM - Sinai Cement Co. (PULLBACK)
+Non-Energy Minerals | ATR 3.601 (3.8%/day) | ADV 38.3M EGP | RSI 50.1 | EMA10 97.478 | RS vs EGX30 +1.0pts
 
-- Uptrend: EMA20 369.51 > EMA50 344.40 > SMA200 198.59
-- Pulled back toward EMA20 369.51 (low 367.20)
-- RSI 52 reset, Stoch %K 18 above %D 18 and rising
-- ⚠ 1M high 447 sits below T1 - resistance
-
-**Fundamentals:** P/E n/a | P/B n/a | EPS n/a | ROE n/a | Div yield 0.2% | D/E 0.80 | Net income n/a | Mkt cap 30.93B
-
-### 5. SCEM - Sinai Cement Co. (PULLBACK)
-Non-Energy Minerals | ATR 3.651 (3.7%/day) | ADV 41.7M EGP | RSI 53.5 | EMA10 97.830 | RS vs EGX30 +5.2pts
-
-- Uptrend: EMA20 96.77 > EMA50 93.27 > SMA200 75.89
-- Pulled back toward EMA20 96.77 (low 97.50)
-- RSI 54 reset, Stoch %K 53 above %D 44 and rising
+- Uptrend: EMA20 96.69 > EMA50 93.37 > SMA200 76.06
+- Pulled back toward EMA20 96.69 (low 95.05)
+- RSI 50 reset, Stoch %K 54 above %D 50 and rising
 - ⚠ 1M high 106.55 sits below T1 - resistance
 
-**Fundamentals:** P/E 8.25 | P/B 4.23 | EPS 11.84 | ROE 51.3% | Div yield 0.0% | D/E 0.02 | Net income 2.28B | Mkt cap 25.46B
+**Fundamentals:** P/E 8.10 | P/B 4.15 | EPS 11.84 | ROE 51.3% | Div yield 0.0% | D/E 0.02 | Net income 2.28B | Mkt cap 25.01B
 
-### 6. SAUD - Al Baraka Bank Egypt (PULLBACK)
-Finance | ATR 0.800 (3.5%/day) | ADV 9.8M EGP | RSI 53.6 | EMA10 22.303 | RS vs EGX30 +10.4pts
+### 5. ETRS - Egyptian Transport And Commercial Services Co. (Egytrans Nosco) (PULLBACK)
+Transportation | ATR 0.341 (3.1%/day) | ADV 13.9M EGP | RSI 56.6 | EMA10 11.015 | RS vs EGX30 +1.1pts
 
-- Uptrend: EMA20 22.23 > EMA50 22.18 > SMA200 21.69
-- Pulled back toward EMA20 22.23 (low 22.00)
-- RSI 54 reset, Stoch %K 21 above %D 21 and rising
-- ⚠ 1M high 24 sits below T1 - resistance
-
-**Fundamentals:** P/E 4.88 | P/B 1.05 | EPS 4.62 | ROE 22.7% | Div yield 5.0% | D/E 0.44 | Net income 3.48B | Mkt cap 16.41B | Next earnings 2027-03-03
-
-### 7. LCSW - Lecico Egypt SAE (PULLBACK)
-Producer Manufacturing | ATR 1.904 (4.8%/day) | ADV 26.3M EGP | RSI 52.7 | EMA10 40.473 | RS vs EGX30 +12.9pts
-
-- Uptrend: EMA20 39.93 > EMA50 37.73 > SMA200 31.05
-- Pulled back toward EMA20 39.93 (low 39.24)
-- RSI 53 reset, Stoch %K 40 above %D 40 and rising
-- ⚠ 1M high 44.38 sits below T1 - resistance
-
-**Fundamentals:** P/E 39.93 | P/B 0.80 | EPS 1.00 | ROE 2.6% | Div yield 0.0% | D/E 0.81 | Net income 0.24B | Mkt cap 3.33B | Next earnings 2027-03-02
-
-### 8. ETRS - Egyptian Transport And Commercial Services Co. (Egytrans Nosco) (PULLBACK)
-Transportation | ATR 0.350 (3.2%/day) | ADV 13.7M EGP | RSI 53.0 | EMA10 10.985 | RS vs EGX30 +1.4pts
-
-- Uptrend: EMA20 10.95 > EMA50 10.82 > SMA200 9.57
-- Pulled back toward EMA20 10.95 (low 10.90)
-- RSI 53 reset, Stoch %K 38 above %D 35 and rising
+- Uptrend: EMA20 10.97 > EMA50 10.83 > SMA200 9.59
+- Pulled back toward EMA20 10.97 (low 10.94)
+- RSI 57 reset, Stoch %K 42 above %D 38 and rising
 - ⚠ 1M high 11.58 sits below T1 - resistance
 
-**Fundamentals:** P/E 13.62 | P/B 2.23 | EPS 0.81 | ROE 17.3% | Div yield 3.2% | D/E 0.20 | Net income 0.13B | Mkt cap 2.48B
-
-### 9. AIH - Arabia Investments Holding SAE (PULLBACK)
-Finance | ATR 0.0307 (3.8%/day) | ADV 30.2M EGP | RSI 51.7 | EMA10 0.8077 | RS vs EGX30 -0.3pts
-
-- Uptrend: EMA20 0.81 > EMA50 0.78 > SMA200 0.53
-- Pulled back toward EMA20 0.81 (low 0.81)
-- RSI 52 reset, Stoch %K 56 above %D 41 and rising
-- ⚠ 1M high 0.91 sits below T1 - resistance
-- ⚠ Loss-making (negative EPS/ROE/net income)
-
-**Fundamentals:** P/E n/a | P/B n/a | EPS -0.14 | ROE -74.5% | Div yield 0.0% | D/E 8.11 | Net income -0.21B | Mkt cap 1.26B
+**Fundamentals:** P/E 13.79 | P/B 2.25 | EPS 0.81 | ROE 17.3% | Div yield 3.2% | D/E 0.20 | Net income 0.13B | Mkt cap 2.51B
 
 ## Data quality
 
-Universe 296 | screener OK 257 | recovered from fallback 0 | dropped 39
+Universe 296 | screener OK 240 | recovered from fallback 0 | dropped 56
 
 **Dropped** (no fresh, complete data from any source):
 
-- ACFR: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
+- ACFR: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- ALEX: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
 - ALXD: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- ANCC: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- APPF: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- CID: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
+- ANCC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- APPC: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- APPF: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- CID: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
 - CPME: screener missing sma200; fallback fetch failed (HTTP Error 404: Not Found)
-- DCCC: screener missing ema20, ema50, sma200, stoch_k ...; fallback also stale (last bar 2026-12-06)
-- EEP: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EFAC: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EGOTH: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
+- DCCC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback also stale (last bar 2026-12-07)
+- DCRC: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- EEP: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EFAC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGOTH: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGS30AJ1C016-EGP: stale bar 2026-12-07 (session 2026-12-08); fallback history too short
 - EGS3E071C013-EGP: screener missing sma200; fallback history too short
-- EGS65101C015: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EGS65621C012: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EGS65861C014: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- EGS72L31C011: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGS48271C018-EGP: stale bar 2026-12-07 (session 2026-12-08); fallback history too short
+- EGS65101C015: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGS65621C012: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGS65861C014: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EGS659O1C015: stale bar 2026-12-07 (session 2026-12-08); fallback history too short
+- EGS72L31C011: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
 - EGWA: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- ELAB: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- ENPI: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- GEOS: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- GROV: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- HDST: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- KNGC: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
+- EITP: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- ELAB: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- ENPI: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- GEOS: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- GROV: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- GTHE: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- HDST: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- IRAX: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- KNGC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
 - KORA: screener missing sma200; fallback fetch failed (HTTP Error 404: Not Found)
-- MITR: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- MLIC: screener missing ema20, ema50, sma200, stoch_d ...; fallback fetch failed (HTTP Error 404: Not Found)
-- MMHC: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- NAMI: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- NAPR: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- NBCC: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- NFCI: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- NMIN: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- OCAP: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- PMSC: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- POCO: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
+- LKGP: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- MITR: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- MLIC: screener missing ema20, ema50, sma200, bb_lower ...; fallback fetch failed (HTTP Error 404: Not Found)
+- MMHC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- NAMI: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- NBCC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- NBKE: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- NCGC: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- NFCI: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- NMIN: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- OCAP: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- PACH: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- PMSC: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- POCO: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
 - RMTV: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- SIEG: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
-- SINA: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
+- SIEG: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- SINA: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
+- SMPP: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- SNFI: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
 - SPRK: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
-- YAYT: screener missing ema20, ema50, sma200, stoch_k ...; fallback fetch failed (HTTP Error 404: Not Found)
+- SUCE: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- TORA: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- WATP: stale bar 2026-12-07 (session 2026-12-08); fallback fetch failed (HTTP Error 404: Not Found)
+- YAYT: screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)
 
 <details><summary>Run log</summary>
 
@@ -163,11 +134,11 @@ Universe 296 | screener OK 257 | recovered from fallback 0 | dropped 39
 |---|---|---|
 | UNIVERSE | OK | 296 stocks from TradingView |
 | INDEX | OK | EGX30 from TradingView |
-| SESSION | OK | 2026-12-07 (newest trade in screener data) |
-| VALIDATE | PARTIAL | 257 ready, 39 need recovery |
-| RECOVER | PARTIAL | 0 recovered, 39 dropped |
-| ENRICH | PARTIAL | previous-bar Stoch for 0/14 pullback candidates |
-| SCAN | OK | 9 setups from 257 stocks |
+| SESSION | OK | 2026-12-08 (newest trade in screener data) |
+| VALIDATE | PARTIAL | 240 ready, 56 need recovery |
+| RECOVER | PARTIAL | 0 recovered, 56 dropped |
+| ENRICH | PARTIAL | previous-bar Stoch for 0/6 pullback candidates |
+| SCAN | OK | 5 setups from 240 stocks |
 | AI_REVIEW | SKIPPED | ANTHROPIC_API_KEY not set |
 
 </details>

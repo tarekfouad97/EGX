@@ -42,16 +42,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "MFPC",
-  "name": "Misr Fertilizers Production Company MOPCO",
-  "sector": "Process Industries",
+  "symbol": "HDBK",
+  "name": "Housing & Development Bank",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "HDBK",
-  "name": "Housing & Development Bank",
-  "sector": "Finance",
+  "symbol": "MFPC",
+  "name": "Misr Fertilizers Production Company MOPCO",
+  "sector": "Process Industries",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -70,9 +70,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "ALCN",
-  "name": "Alexandria Containers & Goods",
-  "sector": "Transportation",
+  "symbol": "EFIH",
+  "name": "e-finance for Digital and Financial Investments S.A.E.",
+  "sector": "Technology Services",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -84,9 +84,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "EFIH",
-  "name": "e-finance for Digital and Financial Investments S.A.E.",
-  "sector": "Technology Services",
+  "symbol": "ALCN",
+  "name": "Alexandria Containers & Goods",
+  "sector": "Transportation",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -182,16 +182,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "OCDI",
-  "name": "Six of October Development & Investment (SODIC)",
-  "sector": "Finance",
+  "symbol": "JUFO",
+  "name": "Juhayna Food Industries",
+  "sector": "Consumer Non-Durables",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "JUFO",
-  "name": "Juhayna Food Industries",
-  "sector": "Consumer Non-Durables",
+  "symbol": "OCDI",
+  "name": "Six of October Development & Investment (SODIC)",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -280,13 +280,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "ARCC",
-  "name": "Arabian Cement Company",
-  "sector": "Non-Energy Minerals",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "GBCO",
   "name": "GB Corp",
   "sector": "Distribution Services",
@@ -294,9 +287,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "EGCH",
-  "name": "Egyptian Chemical Industries",
-  "sector": "Process Industries",
+  "symbol": "ARCC",
+  "name": "Arabian Cement Company",
+  "sector": "Non-Energy Minerals",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -304,6 +297,13 @@
   "symbol": "CLHO",
   "name": "Cleopatra Hospital Company",
   "sector": "Health Services",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "EGCH",
+  "name": "Egyptian Chemical Industries",
+  "sector": "Process Industries",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -322,18 +322,18 @@
   "pricescale": 100
  },
  {
-  "symbol": "MOIL",
-  "name": "Maridive & Oil Services SAE",
-  "sector": "Industrial Services",
-  "currency": "USD",
-  "pricescale": 1000
- },
- {
   "symbol": "TAQA",
   "name": "TAQA Arabia",
   "sector": "Utilities",
   "currency": "EGP",
   "pricescale": 100
+ },
+ {
+  "symbol": "MOIL",
+  "name": "Maridive & Oil Services SAE",
+  "sector": "Industrial Services",
+  "currency": "USD",
+  "pricescale": 1000
  },
  {
   "symbol": "NBKE",
@@ -350,16 +350,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "MBSC",
-  "name": "Misr Beni Suef Cement Co. SAE",
-  "sector": "Non-Energy Minerals",
+  "symbol": "SKPC",
+  "name": "Sidi Kerir Petrochemicals",
+  "sector": "Process Industries",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "SKPC",
-  "name": "Sidi Kerir Petrochemicals",
-  "sector": "Process Industries",
+  "symbol": "MBSC",
+  "name": "Misr Beni Suef Cement Co. SAE",
+  "sector": "Non-Energy Minerals",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -371,16 +371,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "PHAR",
-  "name": "Egyptian International Pharmaceutical Industries Co.",
-  "sector": "Health Technology",
+  "symbol": "MCQE",
+  "name": "Misr Cement Co. (Qena)",
+  "sector": "Non-Energy Minerals",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "MCQE",
-  "name": "Misr Cement Co. (Qena)",
-  "sector": "Non-Energy Minerals",
+  "symbol": "PHAR",
+  "name": "Egyptian International Pharmaceutical Industries Co.",
+  "sector": "Health Technology",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -406,20 +406,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "TALM",
-  "name": "Taaleem Management Services S.A.E",
-  "sector": "Consumer Services",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
-  "symbol": "EFIC",
-  "name": "Egyptian Financial & Industrial Co.",
-  "sector": "Process Industries",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "AMOC",
   "name": "Alexandria Mineral Oils Co.",
   "sector": "Energy Minerals",
@@ -432,6 +418,20 @@
   "sector": "Finance",
   "currency": "USD",
   "pricescale": 1000
+ },
+ {
+  "symbol": "TALM",
+  "name": "Taaleem Management Services S.A.E",
+  "sector": "Consumer Services",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "EFIC",
+  "name": "Egyptian Financial & Industrial Co.",
+  "sector": "Process Industries",
+  "currency": "EGP",
+  "pricescale": 100
  },
  {
   "symbol": "EGTS",
@@ -455,13 +455,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "ATQA",
-  "name": "Misr National Steel",
-  "sector": "Producer Manufacturing",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "POUL",
   "name": "Cairo Poultry Co.",
   "sector": "Process Industries",
@@ -469,8 +462,15 @@
   "pricescale": 100
  },
  {
-  "symbol": "CPME",
-  "name": "Catalyst Partners Middle East",
+  "symbol": "ATQA",
+  "name": "Misr National Steel",
+  "sector": "Producer Manufacturing",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "BINV",
+  "name": "B Investments Holding SAE",
   "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
@@ -483,16 +483,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "BINV",
-  "name": "B Investments Holding SAE",
-  "sector": "Finance",
+  "symbol": "ISPH",
+  "name": "Ibnsina Pharma",
+  "sector": "Distribution Services",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "ISPH",
-  "name": "Ibnsina Pharma",
-  "sector": "Distribution Services",
+  "symbol": "CPME",
+  "name": "Catalyst Partners Middle East",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -518,16 +518,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "MIPH",
-  "name": "Minapharm Pharmaceuticals",
-  "sector": "Health Technology",
+  "symbol": "SVCE",
+  "name": "South Valley Cement Co.",
+  "sector": "Non-Energy Minerals",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "PHTV",
-  "name": "Pyramisa Hotels",
-  "sector": "Consumer Services",
+  "symbol": "MIPH",
+  "name": "Minapharm Pharmaceuticals",
+  "sector": "Health Technology",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -539,16 +539,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "SUGR",
-  "name": "Delta Sugar",
-  "sector": "Process Industries",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
-  "symbol": "SVCE",
-  "name": "South Valley Cement Co.",
-  "sector": "Non-Energy Minerals",
+  "symbol": "PHTV",
+  "name": "Pyramisa Hotels",
+  "sector": "Consumer Services",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -560,9 +553,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "AMES",
-  "name": "Alexandria New Medical Center Co.",
-  "sector": "Health Services",
+  "symbol": "SUGR",
+  "name": "Delta Sugar",
+  "sector": "Process Industries",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -588,15 +581,15 @@
   "pricescale": 100
  },
  {
-  "symbol": "AMIA",
-  "name": "Arab Moltaqa Investments Company",
-  "sector": "Finance",
+  "symbol": "AMES",
+  "name": "Alexandria New Medical Center Co.",
+  "sector": "Health Services",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "MOIN",
-  "name": "Mohandes Insurance Co.",
+  "symbol": "AMIA",
+  "name": "Arab Moltaqa Investments Company",
   "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
@@ -605,6 +598,13 @@
   "symbol": "CPCI",
   "name": "Kahira Pharmaceuticals & Chemical Industries Co.",
   "sector": "Health Technology",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "MOIN",
+  "name": "Mohandes Insurance Co.",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -630,6 +630,20 @@
   "pricescale": 100
  },
  {
+  "symbol": "DOMT",
+  "name": "Arabian Food Industries Co.",
+  "sector": "Consumer Non-Durables",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "SAIB",
+  "name": "Societe Arabe Internationale de Banque",
+  "sector": "Finance",
+  "currency": "USD",
+  "pricescale": 100
+ },
+ {
   "symbol": "SPHT",
   "name": "El Shams Pyramids Co. for Hotels & Touristic Projects SAE",
   "sector": "Consumer Services",
@@ -644,13 +658,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "ISMQ",
-  "name": "Iron & Steel for Mines & Quarries",
-  "sector": "Non-Energy Minerals",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "PRDC",
   "name": "Pioneers Properties for Urban Development",
   "sector": "Finance",
@@ -658,16 +665,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "ZMID",
-  "name": "Zahraa Maadi Investment & Development",
-  "sector": "Finance",
+  "symbol": "ISMQ",
+  "name": "Iron & Steel for Mines & Quarries",
+  "sector": "Non-Energy Minerals",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "DOMT",
-  "name": "Arabian Food Industries Co.",
-  "sector": "Consumer Non-Durables",
+  "symbol": "ZMID",
+  "name": "Zahraa Maadi Investment & Development",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -686,13 +693,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "SAIB",
-  "name": "Societe Arabe Internationale de Banque",
-  "sector": "Finance",
-  "currency": "USD",
-  "pricescale": 100
- },
- {
   "symbol": "SPIN",
   "name": "Alexandria Spinning & Weaving",
   "sector": "Process Industries",
@@ -700,22 +700,8 @@
   "pricescale": 100
  },
  {
-  "symbol": "GOUR",
-  "name": "Gourmet Egypt.Com Foods",
-  "sector": "Retail Trade",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "ELEC",
   "name": "Electro Cable Egypt",
-  "sector": "Producer Manufacturing",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
-  "symbol": "ENGC",
-  "name": "Industrial Engineering Co. for Construction & Development",
   "sector": "Producer Manufacturing",
   "currency": "EGP",
   "pricescale": 100
@@ -728,15 +714,29 @@
   "pricescale": 100
  },
  {
-  "symbol": "ACAP",
-  "name": "A Capital Holding",
-  "sector": "Finance",
+  "symbol": "GOUR",
+  "name": "Gourmet Egypt.Com Foods",
+  "sector": "Retail Trade",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "ENGC",
+  "name": "Industrial Engineering Co. for Construction & Development",
+  "sector": "Producer Manufacturing",
   "currency": "EGP",
   "pricescale": 100
  },
  {
   "symbol": "CNFN",
   "name": "Contact Financial Holding SAE",
+  "sector": "Finance",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "ACAP",
+  "name": "A Capital Holding",
   "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
@@ -749,16 +749,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "MICH",
-  "name": "Misr Chemical Industries Ltd.",
-  "sector": "Process Industries",
+  "symbol": "SDTI",
+  "name": "Sharm Dreams Co. for Tourism Investment",
+  "sector": "Consumer Services",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "SDTI",
-  "name": "Sharm Dreams Co. for Tourism Investment",
-  "sector": "Consumer Services",
+  "symbol": "MICH",
+  "name": "Misr Chemical Industries Ltd.",
+  "sector": "Process Industries",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -777,13 +777,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "AFMC",
-  "name": "Alexandria Flour Mills Co.",
-  "sector": "Retail Trade",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "NINH",
   "name": "Nozha International Hospital",
   "sector": "Health Services",
@@ -793,6 +786,13 @@
  {
   "symbol": "GSSC",
   "name": "General Silos & Storage Co.",
+  "sector": "Retail Trade",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "AFMC",
+  "name": "Alexandria Flour Mills Co.",
   "sector": "Retail Trade",
   "currency": "EGP",
   "pricescale": 100
@@ -861,16 +861,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "UEFM",
-  "name": "Upper Egypt Flour Mills Co.",
-  "sector": "Process Industries",
+  "symbol": "INFI",
+  "name": "Ismailia National Food Industries",
+  "sector": "Consumer Non-Durables",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "INFI",
-  "name": "Ismailia National Food Industries",
-  "sector": "Consumer Non-Durables",
+  "symbol": "UEFM",
+  "name": "Upper Egypt Flour Mills Co.",
+  "sector": "Process Industries",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -882,11 +882,11 @@
   "pricescale": 100
  },
  {
-  "symbol": "CFGH",
-  "name": "Concrete Fashion Group for Commercial and Industrial Investments S.A.E",
-  "sector": "Retail Trade",
-  "currency": "USD",
-  "pricescale": 1000
+  "symbol": "GPIM",
+  "name": "GPI For Urban Growth",
+  "sector": "Finance",
+  "currency": "EGP",
+  "pricescale": 100
  },
  {
   "symbol": "GDWA",
@@ -896,11 +896,18 @@
   "pricescale": 1000
  },
  {
-  "symbol": "GPIM",
-  "name": "GPI For Urban Growth",
-  "sector": "Finance",
+  "symbol": "ASCM",
+  "name": "ASEC Co. for Mining",
+  "sector": "Non-Energy Minerals",
   "currency": "EGP",
   "pricescale": 100
+ },
+ {
+  "symbol": "CFGH",
+  "name": "Concrete Fashion Group for Commercial and Industrial Investments S.A.E",
+  "sector": "Retail Trade",
+  "currency": "USD",
+  "pricescale": 1000
  },
  {
   "symbol": "ZEOT",
@@ -910,9 +917,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "ASCM",
-  "name": "ASEC Co. for Mining",
-  "sector": "Non-Energy Minerals",
+  "symbol": "LCSW",
+  "name": "Lecico Egypt SAE",
+  "sector": "Producer Manufacturing",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -920,13 +927,6 @@
   "symbol": "ETRS",
   "name": "Egyptian Transport And Commercial Services Co. (Egytrans Nosco)",
   "sector": "Transportation",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
-  "symbol": "LCSW",
-  "name": "Lecico Egypt SAE",
-  "sector": "Producer Manufacturing",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -945,13 +945,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "ELSH",
-  "name": "El-Shams Housing & Development SA",
-  "sector": "Finance",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "NAHO",
   "name": "Naeem Holding Co.",
   "sector": "Finance",
@@ -959,8 +952,29 @@
   "pricescale": 1000
  },
  {
+  "symbol": "ELSH",
+  "name": "El-Shams Housing & Development SA",
+  "sector": "Finance",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "SNFC",
+  "name": "Sharkia National Food",
+  "sector": "Process Industries",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
   "symbol": "ACTF",
   "name": "Act Financial",
+  "sector": "Finance",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "ICID",
+  "name": "International Company for Investment & Development",
   "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
@@ -987,13 +1001,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "SNFC",
-  "name": "Sharkia National Food",
-  "sector": "Process Industries",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "ATLC",
   "name": "Al Tawfeek Leasing Company-A.T.LEASE",
   "sector": "Finance",
@@ -1011,13 +1018,6 @@
   "symbol": "GTWL",
   "name": "Golden Textiles & Clothes Wool",
   "sector": "Process Industries",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
-  "symbol": "ICID",
-  "name": "International Company for Investment & Development",
-  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1043,13 +1043,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "NARE",
-  "name": "Naeem Real Estate Holding Group",
-  "sector": "Finance",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "RACC",
   "name": "Raya Contact Center",
   "sector": "Commercial Services",
@@ -1057,9 +1050,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "MOSC",
-  "name": "Misr Oils & Soap Co.",
-  "sector": "Process Industries",
+  "symbol": "NARE",
+  "name": "Naeem Real Estate Holding Group",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1071,9 +1064,23 @@
   "pricescale": 100
  },
  {
+  "symbol": "MOSC",
+  "name": "Misr Oils & Soap Co.",
+  "sector": "Process Industries",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
   "symbol": "MENA",
   "name": "Mena Touristic & Real Estate Investment",
   "sector": "Finance",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "ADPC",
+  "name": "Arab Dairy Products Co. Arab Dairy - Panda",
+  "sector": "Consumer Non-Durables",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1092,16 +1099,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "ADPC",
-  "name": "Arab Dairy Products Co. Arab Dairy - Panda",
-  "sector": "Consumer Non-Durables",
+  "symbol": "ECAP",
+  "name": "El Ezz Ceramics & Porcelain Co. (Gemma)",
+  "sector": "Producer Manufacturing",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "ECAP",
-  "name": "El Ezz Ceramics & Porcelain Co. (Gemma)",
-  "sector": "Producer Manufacturing",
+  "symbol": "MILS",
+  "name": "North Cairo Mills Co.",
+  "sector": "Process Industries",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1127,13 +1134,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "MILS",
-  "name": "North Cairo Mills Co.",
-  "sector": "Process Industries",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "EHDR",
   "name": "Egyptians Housing Development & Reconstruction",
   "sector": "Finance",
@@ -1148,13 +1148,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "KRDI",
-  "name": "Al Khair River for Development Agriculture Investment and Environmental Services",
-  "sector": "Finance",
-  "currency": "EGP",
-  "pricescale": 1000
- },
- {
   "symbol": "DCRC",
   "name": "Delta Construction & Rebuilding Co.",
   "sector": "Finance",
@@ -1162,11 +1155,11 @@
   "pricescale": 100
  },
  {
-  "symbol": "MAAL",
-  "name": "Marseilla Al Masreia Al Khalegeya for Holding Investment",
+  "symbol": "KRDI",
+  "name": "Al Khair River for Development Agriculture Investment and Environmental Services",
   "sector": "Finance",
   "currency": "EGP",
-  "pricescale": 100
+  "pricescale": 1000
  },
  {
   "symbol": "AIH",
@@ -1176,6 +1169,13 @@
   "pricescale": 1000
  },
  {
+  "symbol": "MAAL",
+  "name": "Marseilla Al Masreia Al Khalegeya for Holding Investment",
+  "sector": "Finance",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
   "symbol": "ASPI",
   "name": "Aspire Capital Holding for Financial Investments",
   "sector": "Finance",
@@ -1183,16 +1183,16 @@
   "pricescale": 1000
  },
  {
-  "symbol": "ODIN",
-  "name": "ODIN Investments",
-  "sector": "Finance",
+  "symbol": "DTPP",
+  "name": "Delta for Printing & Packaging",
+  "sector": "Process Industries",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "DTPP",
-  "name": "Delta for Printing & Packaging",
-  "sector": "Process Industries",
+  "symbol": "ODIN",
+  "name": "ODIN Investments",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1207,6 +1207,13 @@
   "symbol": "SCFM",
   "name": "South Cairo & Giza Mills & Bakeries",
   "sector": "Process Industries",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "COSG",
+  "name": "Cairo Oils & Soap",
+  "sector": "Consumer Non-Durables",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1239,9 +1246,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "COSG",
-  "name": "Cairo Oils & Soap",
-  "sector": "Consumer Non-Durables",
+  "symbol": "EGS3I0S1C019",
+  "name": "Future Care For Medical Industries",
+  "sector": "Distribution Services",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1251,13 +1258,6 @@
   "sector": "Producer Manufacturing",
   "currency": "EGP",
   "pricescale": 1000
- },
- {
-  "symbol": "EGS3I0S1C019",
-  "name": "Future Care For Medical Industries",
-  "sector": "Distribution Services",
-  "currency": "EGP",
-  "pricescale": 100
  },
  {
   "symbol": "IEEC",
@@ -1274,13 +1274,6 @@
   "pricescale": 1000
  },
  {
-  "symbol": "OBRI",
-  "name": "El Obour Real Estate Investment",
-  "sector": "Finance",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "NHPS",
   "name": "National Housing for Professional Syndicates",
   "sector": "Finance",
@@ -1288,9 +1281,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "TANM",
-  "name": "Tanmiya for Real Estate Investment",
+  "symbol": "OBRI",
+  "name": "El Obour Real Estate Investment",
   "sector": "Finance",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "PRCL",
+  "name": "General Co. for Ceramic & Porcelain Products",
+  "sector": "Retail Trade",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1302,9 +1302,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "PRCL",
-  "name": "General Co. for Ceramic & Porcelain Products",
-  "sector": "Retail Trade",
+  "symbol": "TANM",
+  "name": "Tanmiya for Real Estate Investment",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1330,13 +1330,6 @@
   "pricescale": 100
  },
  {
-  "symbol": "RUBX",
-  "name": "Rubex International for Plastic & Acrylic Manufacturing",
-  "sector": "Consumer Durables",
-  "currency": "EGP",
-  "pricescale": 100
- },
- {
   "symbol": "ICLE",
   "name": "International Co. for Leasing SAE",
   "sector": "Finance",
@@ -1351,11 +1344,11 @@
   "pricescale": 100
  },
  {
-  "symbol": "UNIP",
-  "name": "Universal Co. for Paper & Packaging Materials-Unipack",
-  "sector": "Process Industries",
+  "symbol": "RUBX",
+  "name": "Rubex International for Plastic & Acrylic Manufacturing",
+  "sector": "Consumer Durables",
   "currency": "EGP",
-  "pricescale": 1000
+  "pricescale": 100
  },
  {
   "symbol": "PRMH",
@@ -1365,9 +1358,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "COPR",
-  "name": "Cooper for Commercial Investment & Real Estate Development",
-  "sector": "Finance",
+  "symbol": "UNIP",
+  "name": "Universal Co. for Paper & Packaging Materials-Unipack",
+  "sector": "Process Industries",
   "currency": "EGP",
   "pricescale": 1000
  },
@@ -1379,6 +1372,13 @@
   "pricescale": 100
  },
  {
+  "symbol": "COPR",
+  "name": "Cooper for Commercial Investment & Real Estate Development",
+  "sector": "Finance",
+  "currency": "EGP",
+  "pricescale": 1000
+ },
+ {
   "symbol": "KWIN",
   "name": "El Kahera El Watania Investment",
   "sector": "Finance",
@@ -1386,9 +1386,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "RTVC",
-  "name": "Remco for Touristic Villages Construction",
-  "sector": "Industrial Services",
+  "symbol": "TYCN",
+  "name": "Tycoon Holding Company For Financial Investments",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1407,9 +1407,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "TYCN",
-  "name": "Tycoon Holding Company For Financial Investments",
-  "sector": "Finance",
+  "symbol": "RTVC",
+  "name": "Remco for Touristic Villages Construction",
+  "sector": "Industrial Services",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1428,6 +1428,13 @@
   "pricescale": 100
  },
  {
+  "symbol": "ROTO",
+  "name": "Rowad Tourism (Al Rowad) Co",
+  "sector": "Finance",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
   "symbol": "SPMD",
   "name": "Speed Medical SAE",
   "sector": "Health Services",
@@ -1435,8 +1442,8 @@
   "pricescale": 1000
  },
  {
-  "symbol": "ROTO",
-  "name": "Rowad Tourism (Al Rowad) Co",
+  "symbol": "SEIG",
+  "name": "Saudi Egyptian Investment & Finance Co. SAE",
   "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
@@ -1449,16 +1456,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "SEIG",
-  "name": "Saudi Egyptian Investment & Finance Co. SAE",
+  "symbol": "CCRS",
+  "name": "Gulf Canadian Real Estate Investment Co.",
   "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "CCRS",
-  "name": "Gulf Canadian Real Estate Investment Co.",
-  "sector": "Finance",
+  "symbol": "AREH",
+  "name": "Egyptian Real Estate Group",
+  "sector": "Industrial Services",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1468,13 +1475,6 @@
   "sector": "Commercial Services",
   "currency": "EGP",
   "pricescale": 1000
- },
- {
-  "symbol": "AREH",
-  "name": "Egyptian Real Estate Group",
-  "sector": "Industrial Services",
-  "currency": "EGP",
-  "pricescale": 100
  },
  {
   "symbol": "EGREF",
@@ -1491,9 +1491,9 @@
   "pricescale": 100
  },
  {
-  "symbol": "LKGP",
-  "name": "The Holding Company for Financial Investment - The Lakah Group",
-  "sector": "Health Services",
+  "symbol": "GRCA",
+  "name": "Grand Investment Capital",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1503,13 +1503,6 @@
   "sector": "Commercial Services",
   "currency": "USD",
   "pricescale": 1000
- },
- {
-  "symbol": "GRCA",
-  "name": "Grand Investment Capital",
-  "sector": "Finance",
-  "currency": "EGP",
-  "pricescale": 100
  },
  {
   "symbol": "MMAT",
@@ -1533,16 +1526,16 @@
   "pricescale": 100
  },
  {
-  "symbol": "UTOP",
-  "name": "Utopia Real Estate Investment & Tourism SAE",
-  "sector": "Finance",
+  "symbol": "IBCT",
+  "name": "International Business Corp. for Trading & Agencies",
+  "sector": "Distribution Services",
   "currency": "EGP",
   "pricescale": 100
  },
  {
-  "symbol": "IBCT",
-  "name": "International Business Corp. for Trading & Agencies",
-  "sector": "Distribution Services",
+  "symbol": "UTOP",
+  "name": "Utopia Real Estate Investment & Tourism SAE",
+  "sector": "Finance",
   "currency": "EGP",
   "pricescale": 100
  },
@@ -1879,6 +1872,13 @@
   "symbol": "KORA",
   "name": "KORRA",
   "sector": "Utilities",
+  "currency": "EGP",
+  "pricescale": 100
+ },
+ {
+  "symbol": "LKGP",
+  "name": "The Holding Company for Financial Investment - The Lakah Group",
+  "sector": "Health Services",
   "currency": "EGP",
   "pricescale": 100
  },

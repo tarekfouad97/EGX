@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "index": {
-    "close": 50716.6,
-    "ema20": 50557.903003303916,
-    "ema50": 51047.51830212352,
-    "sma200": 51794.9905,
-    "perf_1w": 1.3521183053557124,
-    "perf_1m": 0.35121321907196607,
-    "rsi": 50.77317291187873,
+    "close": 50669.4,
+    "ema20": 50568.521764894016,
+    "ema50": 51032.6901334128,
+    "sma200": 51809.875,
+    "perf_1w": 0.7281857380559109,
+    "perf_1m": 0.25782018278917296,
+    "rsi": 50.23404625761843,
     "symbol": "EGX30"
   },
   "regime": {
@@ -26,82 +26,35 @@
   },
   "signals": [
     {
-      "symbol": "GPIM",
-      "name": "GPI For Urban Growth",
-      "sector": "Finance",
-      "setup": "PULLBACK",
-      "quality": 75,
-      "reasons": [
-        "Uptrend: EMA20 1.62 > EMA50 1.62 > SMA200 1.27",
-        "Pulled back toward EMA20 1.62 (low 1.62)",
-        "RSI 54 reset, Stoch %K 51 above %D 41 and rising"
-      ],
-      "close": 1.65,
-      "atr": 0.06060392137323051,
-      "atr_pct": 3.7,
-      "adv_egp": 7731773,
-      "ema10": 1.6217927791905111,
-      "rsi": 53.5,
-      "rs_vs_egx30": 6.8,
-      "entry": 1.7,
-      "stop": 1.58,
-      "t1": 1.88,
-      "t2": 2.06,
-      "tick": 0.01,
-      "decimals": 2,
-      "risk_per_share": 0.12,
-      "risk_pct_of_price": 7.1,
-      "rr_t1": 1.5,
-      "shares": 833,
-      "position_egp": 1416,
-      "risk_egp": 100,
-      "warnings": [
-        "1M high 1.75 sits below T1 - resistance"
-      ],
-      "notes": [],
-      "fundamentals": {
-        "pe_ratio": null,
-        "pb_ratio": null,
-        "eps": null,
-        "roe": null,
-        "div_yield": 0,
-        "debt_to_equity": 0,
-        "market_cap": 2700000010.858896,
-        "net_income": null,
-        "revenue": null,
-        "next_earnings": null
-      }
-    },
-    {
       "symbol": "SDTI",
       "name": "Sharm Dreams Co. for Tourism Investment",
       "sector": "Consumer Services",
       "setup": "PULLBACK",
-      "quality": 70,
+      "quality": 80,
       "reasons": [
-        "Uptrend: EMA20 86.21 > EMA50 84.65 > SMA200 62.96",
-        "Pulled back toward EMA20 86.21 (low 85.21)",
-        "RSI 48 reset, Stoch %K 26 above %D 19 and rising"
+        "Uptrend: EMA20 86.20 > EMA50 84.71 > SMA200 63.21",
+        "Pulled back toward EMA20 86.20 (low 84.50)",
+        "RSI 50 reset, Stoch %K 36 above %D 27 and rising"
       ],
-      "close": 85.51,
-      "atr": 3.044296423039682,
+      "close": 86.18,
+      "atr": 3.091132392822562,
       "atr_pct": 3.6,
-      "adv_egp": 13093283,
-      "ema10": 85.85359099750512,
-      "rsi": 48.2,
-      "rs_vs_egx30": 2.0,
-      "entry": 87.17,
-      "stop": 83.12,
-      "t1": 93.24,
-      "t2": 99.32,
+      "adv_egp": 12874129,
+      "ema10": 85.91293808886783,
+      "rsi": 50.2,
+      "rs_vs_egx30": 2.9,
+      "entry": 88.51,
+      "stop": 82.95,
+      "t1": 96.85,
+      "t2": 105.19,
       "tick": 0.01,
       "decimals": 2,
-      "risk_per_share": 4.05,
-      "risk_pct_of_price": 4.6,
+      "risk_per_share": 5.56,
+      "risk_pct_of_price": 6.3,
       "rr_t1": 1.5,
-      "shares": 24,
-      "position_egp": 2092,
-      "risk_egp": 97,
+      "shares": 17,
+      "position_egp": 1505,
+      "risk_egp": 95,
       "warnings": [],
       "notes": [],
       "fundamentals": {
@@ -111,150 +64,99 @@
         "roe": null,
         "div_yield": 0,
         "debt_to_equity": 3.5375335995464297,
-        "market_cap": 4530787000.534951,
+        "market_cap": 4566287261.210409,
         "net_income": null,
         "revenue": null,
         "next_earnings": null
       }
     },
     {
-      "symbol": "EGS3I0S1C019",
-      "name": "Future Care For Medical Industries",
-      "sector": "Distribution Services",
+      "symbol": "COPR",
+      "name": "Cooper for Commercial Investment & Real Estate Development",
+      "sector": "Finance",
       "setup": "PULLBACK",
-      "quality": 65,
+      "quality": 80,
       "reasons": [
-        "Uptrend: EMA20 8.64 > EMA50 8.53 > SMA200 7.64",
-        "Pulled back toward EMA20 8.64 (low 8.28)",
-        "RSI 49 reset, Stoch %K 28 above %D 21 and rising"
+        "Uptrend: EMA20 0.44 > EMA50 0.44 > SMA200 0.40",
+        "Pulled back toward EMA20 0.44 (low 0.43)",
+        "RSI 51 reset, Stoch %K 38 above %D 33 and rising"
       ],
-      "close": 8.63,
-      "atr": 0.3194338150609963,
-      "atr_pct": 3.7,
-      "adv_egp": 6100295,
-      "ema10": 8.493333763359624,
-      "rsi": 49.2,
-      "rs_vs_egx30": -3.4,
-      "entry": 8.69,
-      "stop": 8.12,
-      "t1": 9.54,
-      "t2": 10.4,
-      "tick": 0.01,
-      "decimals": 2,
-      "risk_per_share": 0.57,
-      "risk_pct_of_price": 6.6,
-      "rr_t1": 1.49,
-      "shares": 175,
-      "position_egp": 1521,
+      "close": 0.444,
+      "atr": 0.023117999831374036,
+      "atr_pct": 5.2,
+      "adv_egp": 22165060,
+      "ema10": 0.44310758064727296,
+      "rsi": 51.0,
+      "rs_vs_egx30": 5.7,
+      "entry": 0.449,
+      "stop": 0.421,
+      "t1": 0.491,
+      "t2": 0.533,
+      "tick": 0.001,
+      "decimals": 3,
+      "risk_per_share": 0.028,
+      "risk_pct_of_price": 6.2,
+      "rr_t1": 1.5,
+      "shares": 3571,
+      "position_egp": 1603,
       "risk_egp": 100,
-      "warnings": [
-        "Loss-making (negative EPS/ROE/net income)"
-      ],
+      "warnings": [],
       "notes": [],
       "fundamentals": {
         "pe_ratio": null,
-        "pb_ratio": 42.91397314768772,
-        "eps": -0.0602,
-        "roe": -2.85275498721975,
+        "pb_ratio": null,
+        "eps": null,
+        "roe": null,
         "div_yield": 0,
-        "debt_to_equity": 0.31418402605218904,
-        "market_cap": 993932609.2544804,
-        "net_income": -15457297,
-        "revenue": 65927409,
+        "debt_to_equity": 0,
+        "market_cap": 700029219.1564626,
+        "net_income": null,
+        "revenue": null,
         "next_earnings": null
       }
     },
     {
-      "symbol": "EFIH",
-      "name": "e-finance for Digital and Financial Investments S.A.E.",
-      "sector": "Technology Services",
+      "symbol": "CCRS",
+      "name": "Gulf Canadian Real Estate Investment Co.",
+      "sector": "Finance",
       "setup": "PULLBACK",
-      "quality": 65,
+      "quality": 80,
       "reasons": [
-        "Uptrend: EMA20 24.04 > EMA50 23.93 > SMA200 22.40",
-        "Pulled back toward EMA20 24.04 (low 24.04)",
-        "RSI 55 reset, Stoch %K 59 above %D 56 and rising"
+        "Uptrend: EMA20 2.23 > EMA50 2.18 > SMA200 2.17",
+        "Pulled back toward EMA20 2.23 (low 2.20)",
+        "RSI 51 reset, Stoch %K 12 above %D 10 and rising"
       ],
-      "close": 24.49,
-      "atr": 0.6640647253582285,
-      "atr_pct": 2.7,
-      "adv_egp": 13828087,
-      "ema10": 24.06624654955341,
-      "rsi": 55.3,
-      "rs_vs_egx30": -2.4,
-      "entry": 24.58,
-      "stop": 23.6,
-      "t1": 26.05,
-      "t2": 27.52,
+      "close": 2.22,
+      "atr": 0.12357554960942392,
+      "atr_pct": 5.6,
+      "adv_egp": 15274946,
+      "ema10": 2.2432833277362785,
+      "rsi": 50.8,
+      "rs_vs_egx30": 10.7,
+      "entry": 2.28,
+      "stop": 2.12,
+      "t1": 2.52,
+      "t2": 2.76,
       "tick": 0.01,
       "decimals": 2,
-      "risk_per_share": 0.98,
-      "risk_pct_of_price": 4.0,
+      "risk_per_share": 0.16,
+      "risk_pct_of_price": 7.0,
       "rr_t1": 1.5,
-      "shares": 102,
-      "position_egp": 2507,
+      "shares": 625,
+      "position_egp": 1425,
       "risk_egp": 100,
-      "warnings": [
-        "1M high 25.2 sits below T1 - resistance"
-      ],
-      "notes": [],
-      "fundamentals": {
-        "pe_ratio": 35.48761049123315,
-        "pb_ratio": 9.84194218612483,
-        "eps": 0.6901,
-        "roe": 26.354796150737403,
-        "div_yield": 1.21976289517471,
-        "debt_to_equity": 0.037932975639011,
-        "market_cap": 88476226953.46048,
-        "net_income": 1942878186,
-        "revenue": 6773084743,
-        "next_earnings": "2027-03-10"
-      }
-    },
-    {
-      "symbol": "ICFC",
-      "name": "International Co. for Fertilizers & Chemicals",
-      "sector": "Process Industries",
-      "setup": "PULLBACK",
-      "quality": 55,
-      "reasons": [
-        "Uptrend: EMA20 27.96 > EMA50 26.36 > SMA200 19.56",
-        "Pulled back toward EMA20 27.96 (low 28.30)",
-        "RSI 56 reset, Stoch %K 54 above %D 52 and rising"
-      ],
-      "close": 28.68,
-      "atr": 1.423696269460729,
-      "atr_pct": 5.0,
-      "adv_egp": 17184835,
-      "ema10": 28.309594967260825,
-      "rsi": 56.1,
-      "rs_vs_egx30": 6.7,
-      "entry": 29.29,
-      "stop": 25.65,
-      "t1": 34.75,
-      "t2": 40.21,
-      "tick": 0.01,
-      "decimals": 2,
-      "risk_per_share": 3.64,
-      "risk_pct_of_price": 12.4,
-      "rr_t1": 1.5,
-      "shares": 27,
-      "position_egp": 791,
-      "risk_egp": 98,
-      "warnings": [
-        "1M high 31 sits below T1 - resistance"
-      ],
+      "warnings": [],
       "notes": [],
       "fundamentals": {
         "pe_ratio": null,
-        "pb_ratio": 2.602677817888782,
+        "pb_ratio": null,
         "eps": null,
         "roe": null,
         "div_yield": 0,
-        "debt_to_equity": null,
-        "market_cap": 3349107139.854396,
-        "net_income": 205103796,
-        "revenue": 3686669262,
+        "debt_to_equity": 0,
+        "market_cap": 466200010.09090906,
+        "net_income": null,
+        "revenue": null,
         "next_earnings": null
       }
     }
@@ -262,7 +164,7 @@
   "excluded": [
     {
       "symbol": "ALCN",
-      "reason": "ADV 3.5M EGP < 5.0M"
+      "reason": "ADV 3.3M EGP < 5.0M"
     },
     {
       "symbol": "GPPL",
@@ -270,11 +172,11 @@
     },
     {
       "symbol": "SCTS",
-      "reason": "ADV 1.9M EGP < 5.0M"
+      "reason": "ADV 1.7M EGP < 5.0M"
     },
     {
       "symbol": "FAIT",
-      "reason": "ADV 2.1M EGP < 5.0M"
+      "reason": "ADV 1.6M EGP < 5.0M"
     },
     {
       "symbol": "VLMR",
@@ -282,11 +184,11 @@
     },
     {
       "symbol": "IRON",
-      "reason": "ADV 3.2M EGP < 5.0M"
+      "reason": "ADV 3.6M EGP < 5.0M"
     },
     {
       "symbol": "FERC",
-      "reason": "ADV 4.5M EGP < 5.0M"
+      "reason": "ADV 4.1M EGP < 5.0M"
     },
     {
       "symbol": "EGSA",
@@ -297,36 +199,44 @@
       "reason": "quoted in USD - EGP-only sizing"
     },
     {
+      "symbol": "NBKE",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
+      "symbol": "GTHE",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
       "symbol": "UBEE",
-      "reason": "ADV 0.5M EGP < 5.0M"
+      "reason": "ADV 0.4M EGP < 5.0M"
+    },
+    {
+      "symbol": "TALM",
+      "reason": "ADV 4.3M EGP < 5.0M"
     },
     {
       "symbol": "EGBE",
       "reason": "quoted in USD - EGP-only sizing"
     },
     {
-      "symbol": "TALM",
-      "reason": "ADV 4.2M EGP < 5.0M"
-    },
-    {
       "symbol": "EFIC",
-      "reason": "ADV 4.9M EGP < 5.0M"
-    },
-    {
-      "symbol": "MHOT",
-      "reason": "ADV 3.6M EGP < 5.0M"
+      "reason": "ADV 4.8M EGP < 5.0M"
     },
     {
       "symbol": "BINV",
-      "reason": "ADV 1.7M EGP < 5.0M"
+      "reason": "ADV 1.0M EGP < 5.0M"
     },
     {
       "symbol": "CSAG",
-      "reason": "ADV 3.0M EGP < 5.0M"
+      "reason": "ADV 2.1M EGP < 5.0M"
     },
     {
       "symbol": "CICH",
-      "reason": "ADV 0.9M EGP < 5.0M"
+      "reason": "ADV 0.8M EGP < 5.0M"
+    },
+    {
+      "symbol": "ALEX",
+      "reason": "ADV 0.0M EGP < 5.0M"
     },
     {
       "symbol": "MIPH",
@@ -334,7 +244,7 @@
     },
     {
       "symbol": "PHTV",
-      "reason": "ADV 0.5M EGP < 5.0M"
+      "reason": "ADV 0.4M EGP < 5.0M"
     },
     {
       "symbol": "IFAP",
@@ -342,19 +252,11 @@
     },
     {
       "symbol": "OLFI",
-      "reason": "ADV 4.1M EGP < 5.0M"
-    },
-    {
-      "symbol": "CPCI",
-      "reason": "ADV 4.2M EGP < 5.0M"
-    },
-    {
-      "symbol": "DOMT",
       "reason": "ADV 3.9M EGP < 5.0M"
     },
     {
-      "symbol": "SAIB",
-      "reason": "quoted in USD - EGP-only sizing"
+      "symbol": "CPCI",
+      "reason": "ADV 3.7M EGP < 5.0M"
     },
     {
       "symbol": "SPHT",
@@ -362,19 +264,23 @@
     },
     {
       "symbol": "EGAS",
-      "reason": "ADV 1.8M EGP < 5.0M"
+      "reason": "ADV 1.7M EGP < 5.0M"
     },
     {
       "symbol": "AXPH",
-      "reason": "ADV 1.7M EGP < 5.0M"
+      "reason": "ADV 1.5M EGP < 5.0M"
     },
     {
       "symbol": "SPIN",
       "reason": "ADV 2.5M EGP < 5.0M"
     },
     {
+      "symbol": "SAIB",
+      "reason": "quoted in USD - EGP-only sizing"
+    },
+    {
       "symbol": "ENGC",
-      "reason": "ADV 4.3M EGP < 5.0M"
+      "reason": "ADV 3.9M EGP < 5.0M"
     },
     {
       "symbol": "CNFN",
@@ -382,39 +288,43 @@
     },
     {
       "symbol": "ACAP",
-      "reason": "ADV 3.1M EGP < 5.0M"
+      "reason": "ADV 3.0M EGP < 5.0M"
     },
     {
       "symbol": "OCPH",
-      "reason": "ADV 2.2M EGP < 5.0M"
+      "reason": "ADV 2.1M EGP < 5.0M"
+    },
+    {
+      "symbol": "UNIT",
+      "reason": "ADV 2.3M EGP < 5.0M"
     },
     {
       "symbol": "GSSC",
       "reason": "ADV 0.3M EGP < 5.0M"
     },
     {
-      "symbol": "UNIT",
-      "reason": "ADV 2.4M EGP < 5.0M"
+      "symbol": "ACGC",
+      "reason": "ADV 3.8M EGP < 5.0M"
     },
     {
       "symbol": "WCDF",
-      "reason": "ADV 0.7M EGP < 5.0M"
+      "reason": "ADV 0.6M EGP < 5.0M"
     },
     {
       "symbol": "MFSC",
-      "reason": "ADV 0.5M EGP < 5.0M"
+      "reason": "ADV 0.4M EGP < 5.0M"
     },
     {
       "symbol": "UEFM",
-      "reason": "ADV 1.5M EGP < 5.0M"
-    },
-    {
-      "symbol": "GDWA",
-      "reason": "ADV 3.9M EGP < 5.0M"
+      "reason": "ADV 1.6M EGP < 5.0M"
     },
     {
       "symbol": "CFGH",
       "reason": "quoted in USD - EGP-only sizing"
+    },
+    {
+      "symbol": "GDWA",
+      "reason": "ADV 3.6M EGP < 5.0M"
     },
     {
       "symbol": "ADCI",
@@ -425,20 +335,24 @@
       "reason": "quoted in USD - EGP-only sizing"
     },
     {
+      "symbol": "ACTF",
+      "reason": "ADV 4.6M EGP < 5.0M"
+    },
+    {
       "symbol": "EDFM",
       "reason": "ADV 0.2M EGP < 5.0M"
     },
     {
       "symbol": "SMFR",
-      "reason": "ADV 2.4M EGP < 5.0M"
+      "reason": "ADV 1.9M EGP < 5.0M"
     },
     {
       "symbol": "GTWL",
-      "reason": "ATR 9.3% outside 1.0-8.0%"
+      "reason": "ATR 9.0% outside 1.0-8.0%"
     },
     {
       "symbol": "ISMA",
-      "reason": "ADV 2.5M EGP < 5.0M"
+      "reason": "ADV 2.2M EGP < 5.0M"
     },
     {
       "symbol": "CEFM",
@@ -446,55 +360,59 @@
     },
     {
       "symbol": "RACC",
-      "reason": "ADV 3.1M EGP < 5.0M"
-    },
-    {
-      "symbol": "NARE",
-      "reason": "ADV 3.3M EGP < 5.0M"
+      "reason": "ADV 2.4M EGP < 5.0M"
     },
     {
       "symbol": "DEIN",
       "reason": "ADV 0.0M EGP < 5.0M"
     },
     {
+      "symbol": "NARE",
+      "reason": "ADV 3.2M EGP < 5.0M"
+    },
+    {
       "symbol": "MOSC",
-      "reason": "ADV 3.6M EGP < 5.0M"
+      "reason": "ADV 3.2M EGP < 5.0M"
     },
     {
       "symbol": "ADPC",
-      "reason": "ADV 2.6M EGP < 5.0M"
+      "reason": "ADV 2.5M EGP < 5.0M"
     },
     {
       "symbol": "EALR",
-      "reason": "ADV 1.4M EGP < 5.0M"
+      "reason": "ADV 1.3M EGP < 5.0M"
     },
     {
       "symbol": "IDRE",
-      "reason": "ADV 1.4M EGP < 5.0M"
+      "reason": "ADV 1.2M EGP < 5.0M"
     },
     {
       "symbol": "ECAP",
-      "reason": "ADV 1.7M EGP < 5.0M"
+      "reason": "ADV 1.8M EGP < 5.0M"
     },
     {
       "symbol": "MILS",
-      "reason": "ADV 2.4M EGP < 5.0M"
-    },
-    {
-      "symbol": "AALR",
       "reason": "ADV 2.3M EGP < 5.0M"
     },
     {
       "symbol": "WKOL",
-      "reason": "ADV 1.4M EGP < 5.0M"
+      "reason": "ADV 1.2M EGP < 5.0M"
+    },
+    {
+      "symbol": "AALR",
+      "reason": "ADV 2.4M EGP < 5.0M"
     },
     {
       "symbol": "NDRL",
       "reason": "quoted in USD - EGP-only sizing"
     },
     {
+      "symbol": "DCRC",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
       "symbol": "ODIN",
-      "reason": "ADV 4.0M EGP < 5.0M"
+      "reason": "ADV 3.9M EGP < 5.0M"
     },
     {
       "symbol": "SCFM",
@@ -502,27 +420,27 @@
     },
     {
       "symbol": "CAED",
-      "reason": "ADV 4.3M EGP < 5.0M"
-    },
-    {
-      "symbol": "CRST",
-      "reason": "ATR 16.2% outside 1.0-8.0%"
+      "reason": "ADV 3.9M EGP < 5.0M"
     },
     {
       "symbol": "NHPS",
-      "reason": "ADV 3.6M EGP < 5.0M"
+      "reason": "ADV 3.9M EGP < 5.0M"
+    },
+    {
+      "symbol": "CRST",
+      "reason": "ATR 15.9% outside 1.0-8.0%"
     },
     {
       "symbol": "AFDI",
-      "reason": "ADV 2.8M EGP < 5.0M"
+      "reason": "ADV 2.6M EGP < 5.0M"
     },
     {
       "symbol": "EBSC",
-      "reason": "ADV 2.3M EGP < 5.0M"
+      "reason": "ADV 2.0M EGP < 5.0M"
     },
     {
       "symbol": "ALUM",
-      "reason": "ADV 1.4M EGP < 5.0M"
+      "reason": "ADV 1.3M EGP < 5.0M"
     },
     {
       "symbol": "ICLE",
@@ -534,43 +452,47 @@
     },
     {
       "symbol": "PRMH",
-      "reason": "ADV 2.9M EGP < 5.0M"
+      "reason": "ADV 2.7M EGP < 5.0M"
     },
     {
       "symbol": "UNIP",
-      "reason": "ADV 4.0M EGP < 5.0M"
+      "reason": "ADV 3.9M EGP < 5.0M"
     },
     {
       "symbol": "APSW",
       "reason": "ADV 0.4M EGP < 5.0M"
     },
     {
-      "symbol": "KWIN",
-      "reason": "ADV 4.1M EGP < 5.0M"
-    },
-    {
       "symbol": "RAKT",
       "reason": "ADV 0.1M EGP < 5.0M"
     },
     {
-      "symbol": "RTVC",
-      "reason": "ADV 0.2M EGP < 5.0M"
+      "symbol": "KWIN",
+      "reason": "ADV 4.0M EGP < 5.0M"
     },
     {
-      "symbol": "ROTO",
-      "reason": "ADV 2.8M EGP < 5.0M"
+      "symbol": "RTVC",
+      "reason": "ADV 1.1M EGP < 5.0M"
     },
     {
       "symbol": "SPMD",
       "reason": "ADV 4.7M EGP < 5.0M"
     },
     {
+      "symbol": "ROTO",
+      "reason": "ADV 2.8M EGP < 5.0M"
+    },
+    {
       "symbol": "SEIG",
-      "reason": "ADV 1.5M EGP < 5.0M"
+      "reason": "ADV 1.4M EGP < 5.0M"
     },
     {
       "symbol": "EPCO",
-      "reason": "ADV 2.3M EGP < 5.0M"
+      "reason": "ADV 1.9M EGP < 5.0M"
+    },
+    {
+      "symbol": "ELNA",
+      "reason": "ADV 0.0M EGP < 5.0M"
     },
     {
       "symbol": "TRTO",
@@ -578,11 +500,7 @@
     },
     {
       "symbol": "MMAT",
-      "reason": "ADV 1.5M EGP < 5.0M"
-    },
-    {
-      "symbol": "ELNA",
-      "reason": "ADV 0.0M EGP < 5.0M"
+      "reason": "ADV 1.4M EGP < 5.0M"
     },
     {
       "symbol": "IBCT",
@@ -602,11 +520,15 @@
     },
     {
       "symbol": "FNAR",
-      "reason": "ADV 1.0M EGP < 5.0M"
+      "reason": "ADV 0.9M EGP < 5.0M"
+    },
+    {
+      "symbol": "EGS30AJ1C016-EGP",
+      "reason": "ADV 0.0M EGP < 5.0M"
     },
     {
       "symbol": "VERT",
-      "reason": "ADV 2.2M EGP < 5.0M"
+      "reason": "ADV 2.0M EGP < 5.0M"
     },
     {
       "symbol": "AMPI",
@@ -614,11 +536,11 @@
     },
     {
       "symbol": "EPPK",
-      "reason": "ADV 1.1M EGP < 5.0M"
+      "reason": "ADV 1.0M EGP < 5.0M"
     },
     {
       "symbol": "RKAZ",
-      "reason": "ADV 0.7M EGP < 5.0M"
+      "reason": "ADV 0.6M EGP < 5.0M"
     },
     {
       "symbol": "BIGP",
@@ -630,7 +552,7 @@
     },
     {
       "symbol": "FIRE",
-      "reason": "ADV 0.1M EGP < 5.0M"
+      "reason": "ADV 0.2M EGP < 5.0M"
     },
     {
       "symbol": "BIDI",
@@ -645,16 +567,32 @@
       "reason": "ADV 0.0M EGP < 5.0M"
     },
     {
+      "symbol": "EGS659O1C015",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
+      "symbol": "APPC",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
       "symbol": "DGTZ",
       "reason": "ADV 0.1M EGP < 5.0M"
     },
     {
+      "symbol": "EGS48271C018-EGP",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
+      "symbol": "EITP",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
       "symbol": "FTNS",
-      "reason": "ADV 0.3M EGP < 5.0M"
+      "reason": "ADV 0.2M EGP < 5.0M"
     },
     {
       "symbol": "GGRN",
-      "reason": "ADV 3.8M EGP < 5.0M"
+      "reason": "ADV 3.2M EGP < 5.0M"
     },
     {
       "symbol": "GTEX",
@@ -662,15 +600,43 @@
     },
     {
       "symbol": "HBCO",
-      "reason": "ADV 3.9M EGP < 5.0M"
+      "reason": "ADV 3.4M EGP < 5.0M"
+    },
+    {
+      "symbol": "IRAX",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
+      "symbol": "LKGP",
+      "reason": "ADV 0.9M EGP < 5.0M"
     },
     {
       "symbol": "NAPR",
-      "reason": "ADV 1.3M EGP < 5.0M"
+      "reason": "ADV 1.0M EGP < 5.0M"
     },
     {
-      "symbol": "PHGC",
-      "reason": "ADV 3.8M EGP < 5.0M"
+      "symbol": "NCGC",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
+      "symbol": "PACH",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
+      "symbol": "SMPP",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
+      "symbol": "SNFI",
+      "reason": "ADV 0.0M EGP < 5.0M"
+    },
+    {
+      "symbol": "SUCE",
+      "reason": "ADV 0.7M EGP < 5.0M"
+    },
+    {
+      "symbol": "TORA",
+      "reason": "ADV 0.4M EGP < 5.0M"
     },
     {
       "symbol": "TOUR",
@@ -679,12 +645,16 @@
     {
       "symbol": "UPMS",
       "reason": "ADV 0.1M EGP < 5.0M"
+    },
+    {
+      "symbol": "WATP",
+      "reason": "ADV 0.1M EGP < 5.0M"
     }
   ],
-  "scanned": 241,
+  "scanned": 258,
   "vetoed": [],
   "ai_review": "skipped - ANTHROPIC_API_KEY not set",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "universe": 297,
   "data_status": {
     "COMI": {
@@ -723,15 +693,15 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "ABUK": {
-      "state": "READY",
-      "source": "tradingview"
-    },
     "EFIH": {
       "state": "READY",
       "source": "tradingview"
     },
     "ORAS": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "ABUK": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -803,11 +773,11 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "BIOC": {
+    "RAYA": {
       "state": "READY",
       "source": "tradingview"
     },
-    "RAYA": {
+    "BIOC": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -827,6 +797,10 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "CIRA": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "CCAP": {
       "state": "READY",
       "source": "tradingview"
@@ -835,19 +809,15 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "CIRA": {
-      "state": "READY",
-      "source": "tradingview"
-    },
     "SCEM": {
       "state": "READY",
       "source": "tradingview"
     },
-    "GBCO": {
+    "ARCC": {
       "state": "READY",
       "source": "tradingview"
     },
-    "ARCC": {
+    "GBCO": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -859,11 +829,11 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "EGSA": {
+    "VALU": {
       "state": "READY",
       "source": "tradingview"
     },
-    "VALU": {
+    "EGSA": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -875,15 +845,19 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "NBKE": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "SAUD": {
       "state": "READY",
       "source": "tradingview"
     },
-    "SKPC": {
+    "MBSC": {
       "state": "READY",
       "source": "tradingview"
     },
-    "MBSC": {
+    "SKPC": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -892,6 +866,10 @@
       "source": "tradingview"
     },
     "PHAR": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "GTHE": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -911,11 +889,11 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "EGBE": {
+    "TALM": {
       "state": "READY",
       "source": "tradingview"
     },
-    "TALM": {
+    "EGBE": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -947,15 +925,15 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "NIPH": {
-      "state": "READY",
-      "source": "tradingview"
-    },
     "ISPH": {
       "state": "READY",
       "source": "tradingview"
     },
     "CPME": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "NIPH": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -971,11 +949,19 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "SVCE": {
+    "ALEX": {
       "state": "READY",
       "source": "tradingview"
     },
     "MIPH": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "SUGR": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "SVCE": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -987,11 +973,11 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "SUGR": {
+    "OIH": {
       "state": "READY",
       "source": "tradingview"
     },
-    "OIH": {
+    "AMES": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1000,10 +986,6 @@
       "source": "tradingview"
     },
     "BONY": {
-      "state": "READY",
-      "source": "tradingview"
-    },
-    "AMES": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1031,19 +1013,15 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "DOMT": {
-      "state": "READY",
-      "source": "tradingview"
-    },
-    "SAIB": {
-      "state": "READY",
-      "source": "tradingview"
-    },
     "SPHT": {
       "state": "READY",
       "source": "tradingview"
     },
     "EGAS": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "DOMT": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1071,15 +1049,19 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "SAIB": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "ELEC": {
       "state": "READY",
       "source": "tradingview"
     },
-    "KABO": {
+    "GOUR": {
       "state": "READY",
       "source": "tradingview"
     },
-    "GOUR": {
+    "KABO": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1115,7 +1097,7 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "GSSC": {
+    "UNIT": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1123,7 +1105,7 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "UNIT": {
+    "GSSC": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1131,11 +1113,11 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "WCDF": {
+    "DSCW": {
       "state": "READY",
       "source": "tradingview"
     },
-    "DSCW": {
+    "WCDF": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1163,11 +1145,15 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "KZPC": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "UEFM": {
       "state": "READY",
       "source": "tradingview"
     },
-    "KZPC": {
+    "CFGH": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1183,7 +1169,7 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "CFGH": {
+    "ETRS": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1191,19 +1177,15 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "ADCI": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "LCSW": {
       "state": "READY",
       "source": "tradingview"
     },
-    "ETRS": {
-      "state": "READY",
-      "source": "tradingview"
-    },
     "ELKA": {
-      "state": "READY",
-      "source": "tradingview"
-    },
-    "ADCI": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1215,19 +1197,7 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "SNFC": {
-      "state": "READY",
-      "source": "tradingview"
-    },
     "ACTF": {
-      "state": "READY",
-      "source": "tradingview"
-    },
-    "ICID": {
-      "state": "READY",
-      "source": "tradingview"
-    },
-    "MPCO": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1235,7 +1205,19 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "SNFC": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "MPCO": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "EDFM": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "ICID": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1267,19 +1249,19 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "NARE": {
-      "state": "READY",
-      "source": "tradingview"
-    },
     "DEIN": {
       "state": "READY",
       "source": "tradingview"
     },
-    "MOSC": {
+    "NARE": {
       "state": "READY",
       "source": "tradingview"
     },
     "MENA": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "MOSC": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1307,10 +1289,6 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "AALR": {
-      "state": "READY",
-      "source": "tradingview"
-    },
     "WKOL": {
       "state": "READY",
       "source": "tradingview"
@@ -1319,15 +1297,19 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "AALR": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "NDRL": {
       "state": "READY",
       "source": "tradingview"
     },
-    "KRDI": {
+    "DCRC": {
       "state": "READY",
       "source": "tradingview"
     },
-    "AIH": {
+    "KRDI": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1351,11 +1333,11 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "SCFM": {
+    "COSG": {
       "state": "READY",
       "source": "tradingview"
     },
-    "COSG": {
+    "SCFM": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1375,19 +1357,15 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "EGS3I0S1C019": {
-      "state": "READY",
-      "source": "tradingview"
-    },
     "CERA": {
       "state": "READY",
       "source": "tradingview"
     },
-    "IEEC": {
+    "EGS3I0S1C019": {
       "state": "READY",
       "source": "tradingview"
     },
-    "CRST": {
+    "IEEC": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1399,6 +1377,14 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "TANM": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "CRST": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "PRCL": {
       "state": "READY",
       "source": "tradingview"
@@ -1407,15 +1393,15 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "TANM": {
-      "state": "READY",
-      "source": "tradingview"
-    },
     "AFDI": {
       "state": "READY",
       "source": "tradingview"
     },
     "EBSC": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "RUBX": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1428,10 +1414,6 @@
       "source": "tradingview"
     },
     "MEGM": {
-      "state": "READY",
-      "source": "tradingview"
-    },
-    "RUBX": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1451,15 +1433,15 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "RAKT": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "KWIN": {
       "state": "READY",
       "source": "tradingview"
     },
-    "TYCN": {
-      "state": "READY",
-      "source": "tradingview"
-    },
-    "RAKT": {
+    "RTVC": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1467,7 +1449,7 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "RTVC": {
+    "TYCN": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1479,11 +1461,11 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "ROTO": {
+    "SPMD": {
       "state": "READY",
       "source": "tradingview"
     },
-    "SPMD": {
+    "ROTO": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1515,7 +1497,7 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "GRCA": {
+    "ELNA": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1523,11 +1505,11 @@
       "state": "READY",
       "source": "tradingview"
     },
-    "MMAT": {
+    "GRCA": {
       "state": "READY",
       "source": "tradingview"
     },
-    "ELNA": {
+    "MMAT": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1552,6 +1534,10 @@
       "source": "tradingview"
     },
     "FNAR": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "EGS30AJ1C016-EGP": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1595,6 +1581,14 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "EGS659O1C015": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "APPC": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "ADRI": {
       "state": "READY",
       "source": "tradingview"
@@ -1604,6 +1598,14 @@
       "source": "tradingview"
     },
     "DGTZ": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "EGS48271C018-EGP": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "EITP": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1627,6 +1629,14 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "IRAX": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "LKGP": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "LUTS": {
       "state": "READY",
       "source": "tradingview"
@@ -1635,7 +1645,31 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "NCGC": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "PACH": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "PHGC": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "SMPP": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "SNFI": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "SUCE": {
+      "state": "READY",
+      "source": "tradingview"
+    },
+    "TORA": {
       "state": "READY",
       "source": "tradingview"
     },
@@ -1651,41 +1685,21 @@
       "state": "READY",
       "source": "tradingview"
     },
+    "WATP": {
+      "state": "READY",
+      "source": "tradingview"
+    },
     "HALN": {
       "state": "DROPPED",
       "reason": "screener missing sma200; fallback fetch failed (HTTP Error 404: Not Found)"
-    },
-    "NBKE": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
-    "GTHE": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
-    "ALEX": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
     },
     "EGS3E071C013-EGP": {
       "state": "DROPPED",
       "reason": "screener missing sma200; fallback history too short"
     },
-    "DCRC": {
+    "AIHC": {
       "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
-    "EGS30AJ1C016-EGP": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback history too short"
-    },
-    "EGS659O1C015": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback history too short"
-    },
-    "APPC": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
+      "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
     },
     "ACFR": {
       "state": "DROPPED",
@@ -1709,7 +1723,7 @@
     },
     "DCCC": {
       "state": "DROPPED",
-      "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback also stale (last bar 2026-12-24)"
+      "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback also stale (last bar 2026-12-27)"
     },
     "EEP": {
       "state": "DROPPED",
@@ -1722,10 +1736,6 @@
     "EGOTH": {
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
-    },
-    "EGS48271C018-EGP": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback history too short"
     },
     "EGS65101C015": {
       "state": "DROPPED",
@@ -1747,10 +1757,6 @@
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
     },
-    "EITP": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
     "ELAB": {
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
@@ -1771,10 +1777,6 @@
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
     },
-    "IRAX": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
     "KNGC": {
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
@@ -1783,17 +1785,13 @@
       "state": "DROPPED",
       "reason": "screener missing sma200; fallback fetch failed (HTTP Error 404: Not Found)"
     },
-    "LKGP": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
     "MITR": {
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
     },
     "MLIC": {
       "state": "DROPPED",
-      "reason": "screener missing ema20, ema50, sma200, stoch_d ...; fallback fetch failed (HTTP Error 404: Not Found)"
+      "reason": "screener missing ema20, ema50, sma200, bb_lower ...; fallback fetch failed (HTTP Error 404: Not Found)"
     },
     "MMHC": {
       "state": "DROPPED",
@@ -1807,10 +1805,6 @@
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
     },
-    "NCGC": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
     "NFCI": {
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
@@ -1822,10 +1816,6 @@
     "OCAP": {
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
-    },
-    "PACH": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
     },
     "PMSC": {
       "state": "DROPPED",
@@ -1847,29 +1837,9 @@
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
     },
-    "SMPP": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
-    "SNFI": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
     "SPRK": {
       "state": "DROPPED",
       "reason": "screener missing atr, vol_avg_10d, ema20, ema50 ...; fallback fetch failed (HTTP Error 404: Not Found)"
-    },
-    "SUCE": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
-    "TORA": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
-    },
-    "WATP": {
-      "state": "DROPPED",
-      "reason": "stale bar 2026-12-23 (session 2026-12-27); fallback fetch failed (HTTP Error 404: Not Found)"
     },
     "YAYT": {
       "state": "DROPPED",
@@ -1890,27 +1860,27 @@
     {
       "stage": "SESSION",
       "outcome": "OK",
-      "detail": "2026-12-27 (newest trade in screener data)"
+      "detail": "2026-12-28 (newest trade in screener data)"
     },
     {
       "stage": "VALIDATE",
       "outcome": "PARTIAL",
-      "detail": "241 ready, 56 need recovery"
+      "detail": "258 ready, 39 need recovery"
     },
     {
       "stage": "RECOVER",
       "outcome": "PARTIAL",
-      "detail": "0 recovered, 56 dropped"
+      "detail": "0 recovered, 39 dropped"
     },
     {
       "stage": "ENRICH",
       "outcome": "PARTIAL",
-      "detail": "previous-bar Stoch for 0/5 pullback candidates"
+      "detail": "previous-bar Stoch for 0/4 pullback candidates"
     },
     {
       "stage": "SCAN",
       "outcome": "OK",
-      "detail": "5 setups from 241 stocks"
+      "detail": "3 setups from 258 stocks"
     },
     {
       "stage": "AI_REVIEW",
